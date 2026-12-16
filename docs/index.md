@@ -2,9 +2,9 @@
 
 ## 文档地图
 
-- [用户指南](user-guide/index.md)：装包、解析、规则与编排，面向使用方
-- [开发者指南](dev-guide/index.md)：架构分层、状态机设计、测试与发布，面向维护方
-- [API 参考](api-references/index.md)：core / memory / fiction 的公开接口清单
+- [用户指南](user-guide/index.md)：随业务代码归档，重建后恢复
+- [开发者指南](dev-guide/index.md)：工具链门禁、测试布局、版本发布，面向维护方
+- [API 参考](api-references/index.md)：随业务代码归档，重建后恢复
 
 代码与签名按 Dart、Rust 分标签，同页联动切换。
 

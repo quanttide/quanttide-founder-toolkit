@@ -16,6 +16,7 @@
 ### Removed
 
 - `packages/dart`、`packages/rust` 的业务代码、示例、测试与包内文档归档至 `data/archive/toolkit/`；两包仅保留入口、骨架与包元数据
+- `tests/fixtures/` 的规则与工作流 YAML 随归档删除；`docs/` 中指向已归档建模的用户指南、API 参考与开发者指南页面清空为归档说明
 
 ## [0.1.0-alpha.1] - 2026-09-27
 

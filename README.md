@@ -39,9 +39,9 @@ cd packages/rust && cargo test
 ## 文档
 
 - [总述](docs/index.md)：框架定位、解析三步、memory 与 fiction 的共同结构
-- [用户指南](docs/user-guide/index.md)：快速开始、解析、规则与工作流、编排与状态流
-- [开发者指南](docs/dev-guide/index.md)：架构分层、状态机设计、开发测试、版本发布
-- [API 参考](docs/api-references/index.md)：core / memory / fiction 公开接口
+- [用户指南](docs/user-guide/index.md)：随业务代码归档，重建后恢复
+- [开发者指南](docs/dev-guide/index.md)：工具链门禁、测试布局、版本发布
+- [API 参考](docs/api-references/index.md)：随业务代码归档，重建后恢复
 
 文档内代码按 Dart、Rust 分标签切换；站点构建见 [docs/myst.yml](docs/myst.yml)。
 
