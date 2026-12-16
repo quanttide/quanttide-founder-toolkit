@@ -31,12 +31,25 @@ cargo test
 ~~~
 
 :::
+
+:::{tab-item} Go
+:sync: go
+
+~~~sh
+cd packages/go
+go build ./...
+go vet ./...
+go test ./...
+~~~
+
+:::
 ```
 
 ## 测试布局
 
 - Dart：`test/quanttide_founder_test.dart`，骨架冒烟——导出版本号非空
 - Rust：`tests/smoke.rs` 骨架冒烟；`tests/skill.rs` 测 `agent::skill` 的注册、装盘、锁文件与状态比对，临时目录用 `tempfile` 现场搭
+- Go：`quanttidefounder_test.go`，骨架冒烟——导出版本号非空
 
 ## 提交
 

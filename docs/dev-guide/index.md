@@ -19,6 +19,9 @@ quanttide-founder-toolkit/
 │   └── rust/                quanttide-founder（Rust 实现）
 │       ├── src/             lib.rs + agent/（Skill 安装）
 │       └── tests/           skill 与 smoke
+│   └── go/                  quanttidefounder（Go 实现，骨架）
+│       ├── quanttidefounder.go  入口（Version 常量）
+│       └── quanttidefounder_test.go  骨架冒烟
 └── CHANGELOG.md             各包版本记录的索引
 ```
 

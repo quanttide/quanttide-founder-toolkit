@@ -19,6 +19,7 @@
 | :-- | :-- | :-- | :-- |
 | `packages/dart` | Dart | `dart/v0.1.0-alpha.1` | GitHub Release，尚未上架 pub.dev |
 | `packages/rust` | Rust | `rust/v0.1.0-alpha.1` | GitHub Release，尚未上架 crates.io |
+| `packages/go` | Go | `go/v0.1.0-alpha.1` | GitHub Release，模块代理经 `packages/go/vX.Y.Z` 别名 tag |
 
 两侧同构：类型名一致，方法名各随语言惯例（`decideMerge` 对 `decide_merge`）；结构性取舍差异登记在 `packages/rust/CHANGELOG.md`。
 
@@ -32,6 +33,9 @@ cd packages/dart && dart pub get && dart test
 
 # Rust
 cd packages/rust && cargo test
+
+# Go
+cd packages/go && go test ./...
 ```
 
 归档前的示例见 `data/archive/toolkit/`；安装与使用方法待重建后恢复。
@@ -52,7 +56,8 @@ quanttide-founder-toolkit/
 ├── docs/              文档（总述 + 三套文档）
 ├── packages/
 │   ├── dart/          Dart 包 quanttide_founder
-│   └── rust/          Rust 包 quanttide-founder
+│   ├── rust/          Rust 包 quanttide-founder
+│   └── go/            Go 包 quanttidefounder
 ├── CHANGELOG.md       仓库级发布记录与各包索引
 └── README.md          本文件
 ```
@@ -65,6 +70,9 @@ cd packages/dart && dart pub get && dart analyze && dart test
 
 # Rust
 cd packages/rust && cargo test && cargo fmt --check && cargo clippy
+
+# Go
+cd packages/go && go build ./... && go vet ./... && go test ./...
 ```
 
 提交与发布规范见主仓库 `AGENTS.md`；版本记录在各包 `CHANGELOG.md`。

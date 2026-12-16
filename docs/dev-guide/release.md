@@ -17,7 +17,7 @@
 
 ## 发布流程
 
-包在同一个仓库，按 scope 分别发。标签格式 `dart/vX.Y.Z` 与 `rust/vX.Y.Z`，先核对目标包 CHANGELOG 有对应版本记录：
+包在同一个仓库，按 scope 分别发。标签格式 `dart/vX.Y.Z`、`rust/vX.Y.Z` 与 `go/vX.Y.Z`，先核对目标包 CHANGELOG 有对应版本记录：
 
 ~~~sh
 cd packages/<dart|rust>
@@ -42,6 +42,8 @@ git push
 ## 自动化
 
 标签推上来后，CI 会自动跑一遍门禁：格式、测试、clippy，再用 `cargo publish --dry-run` 验一次包形，然后补一条 GitHub Release，预发布版本自动打标。还没上架 crates.io，所以你只要不配 `CRATES_API_TOKEN`，发布那一步就会跳过；配好之后同一个标签重跑一次就能补上。
+
+Go 包走 `release-go.yml`：门禁是 build / vet / test，通过后自动补一个 `packages/go/vX.Y.Z` 模块别名 tag——Go 模块代理按子目录前缀 tag 找版本，人类 tag `go/vX.Y.Z` 拉不到，别名 tag 指向同一提交即可。
 
 ## 发布检查
 

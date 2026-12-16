@@ -9,6 +9,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- `packages/go`：Go 包 `quanttidefounder` 骨架初始化——入口 `quanttidefounder.go`（`Version` 常量）、冒烟测试、README、CHANGELOG、LICENSE；release CI `release-go.yml`（质量门禁 + `packages/go/vX.Y.Z` 模块别名 tag）
+
 ### Changed
 
 - 同步主仓库子模块路径 `assets/memory` → `assets/context` → `data/context` 与组织迁移至 `quanttide`：文档路径示例与包元数据（`pubspec.yaml`、`Cargo.toml`）仓库地址更新
